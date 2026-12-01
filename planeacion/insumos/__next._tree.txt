@@ -1,4 +1,4 @@
-:HL["/memoria-demo/_next/static/chunks/0w9u726aajvm9.css","style"]
+:HL["/memoria-demo/_next/static/chunks/2vuc_5j3q7txz.css","style"]
 :HL["/memoria-demo/_next/static/media/48eea41d8317494f-s.p.0wiir8udbzjvx.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/memoria-demo/_next/static/media/73c8302d2fdfe340-s.p.30xqm3yldpj47.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/memoria-demo/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"insumos","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"planeacion","h":96,"c":"$Q2"}]]
-0:{"b":"jZuapIpP6XLfMjsZEgOTB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KXSSB79XWxWb_I37Y8hwb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

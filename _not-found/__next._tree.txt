@@ -1,4 +1,4 @@
-:HL["/memoria-demo/_next/static/chunks/0w9u726aajvm9.css","style"]
+:HL["/memoria-demo/_next/static/chunks/2vuc_5j3q7txz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"jZuapIpP6XLfMjsZEgOTB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"KXSSB79XWxWb_I37Y8hwb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
