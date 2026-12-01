@@ -5,4 +5,4 @@
 :HL["/memoria-demo/_next/static/media/9f5be66613d9c872-s.p.27korwsf9c79u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"agregar","h":96,"c":"$Q2"}]]
-0:{"b":"KXSSB79XWxWb_I37Y8hwb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dlT_eY9F6fEP6JNfwgHNS","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
