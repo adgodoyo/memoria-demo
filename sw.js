@@ -1,7 +1,7 @@
 // Memoria offline support: after the first load the demo keeps working without network.
-const C = "memoria-v4";
+const C = "memoria-v5";
 const B = new URL(self.registration.scope).pathname.replace(/\/$/, "");
-const PAGES = ["/", "/presentar", "/memoria", "/senales", "/aprendizaje", "/metodo", "/planeacion/insumos", "/planeacion/priorizacion", "/planeacion/datos", "/planeacion/seleccion", "/auditoria", "/auditoria/detalle", "/auditoria/expediente", "/perfil", "/traslado", "/traslado/documento", "/pendientes"].map((p) => B + p);
+const PAGES = ["/", "/presentar", "/memoria", "/senales", "/aprendizaje", "/metodo", "/planeacion/insumos", "/planeacion/priorizacion", "/planeacion/datos", "/planeacion/seleccion", "/auditoria", "/auditoria/detalle", "/auditoria/expediente", "/perfil", "/entrar", "/traslado", "/traslado/documento", "/pendientes"].map((p) => B + p);
 self.addEventListener("install", (e) => {
   self.skipWaiting();
   e.waitUntil(caches.open(C).then(async (c) => {
